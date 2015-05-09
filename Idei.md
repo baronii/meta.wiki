@@ -9,4 +9,3 @@
 * resuscitat hartapoliticii.ro (Cosmin Pojoranu)
 * tradus open data handbook (Alex Morega)
 * descriere și listă de proiecte trecute și idei de la poiana baronilor (Alex Morega)
-* harta corupției de pe româniacurată.ro făcută dinamică (întâi să devină open source) (Andrei Macsut)
