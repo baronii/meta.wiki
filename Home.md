@@ -1,1 +1,1 @@
-Welcome to the meta wiki!
+* [[Idei]] de proiecte
