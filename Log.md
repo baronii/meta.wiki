@@ -1,4 +1,4 @@
-* 2015-05-09 Hackaton 0.5: [event](https://www.facebook.com/events/687403604715013/)
+* 2015-05-09 Hackaton 0.5: [event](https://www.facebook.com/events/687403604715013/), [sumar](https://www.facebook.com/groups/270378973085847/permalink/292027494254328/)
 * 2015-03-29 Hackaton 0.4: [event](https://www.facebook.com/events/381111322073793/?ref=4), [sumar](https://www.facebook.com/groups/270378973085847/permalink/287095494747528/)
 * 2015-02-20 Baronii au participat la [Hackaton Open data](http://odd15.datedeschise.ro/bucuresti/proiecte) ([sumar](https://www.facebook.com/groups/270378973085847/permalink/283655465091531/))
 * 2015-01-25 Hackaton 0.2: [event](https://www.facebook.com/events/1540271829568516/), [sumar](https://www.facebook.com/groups/270378973085847/permalink/280020375455040/)
