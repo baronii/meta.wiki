@@ -8,3 +8,4 @@
 * resuscitat hartapoliticii.ro (Cosmin Pojoranu)
 * tradus open data handbook (Alex Morega)
 * descriere și listă de proiecte trecute și idei de la poiana baronilor (Alex Morega)
+* index cu monitoare oficiale și alte documente publice (Alex Morega)
