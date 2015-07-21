@@ -14,9 +14,9 @@
 * tradus open data handbook
 * descriere și listă de proiecte trecute și idei de la poiana baronilor
 * index cu monitoare oficiale și alte documente publice
-* migrat site Artis Peritia la Jekyll ([repo](https://github.com/rowingpitou/artisperitia.ro), [site curent](http://artisperitia.ro))
-* migrat site legi-internet.ro la Jekyll ([repo](https://github.com/aptiro/legi-internet), [site curent](http://www.legi-internet.ro))
+* migrat site [Artis Peritia](http://artisperitia.ro) la Jekyll ([repo](https://github.com/rowingpitou/artisperitia.ro))
+* migrat site [legi-internet.ro](http://www.legi-internet.ro) la Jekyll ([repo](https://github.com/aptiro/legi-internet))
 * formular protecția datelor personale ([repo](https://github.com/aptiro/formular-protectia-datelor))
-* hambar109 - search în monitoare oficiale ([repo](https://github.com/mgax/hambar109), [site](http://www.hambar109.ro))
+* [hambar109](http://www.hambar109.ro) - search în monitoare oficiale ([repo](https://github.com/mgax/hambar109))
 * petiție cu hartă pentru țâșnitori în București ([repo](https://github.com/mgax/fantani))
 * îmbunătățit [JekyllCMS](https://jekyllcms.grep.ro) ([repo](https://github.com/mgax/jekyllcms))
