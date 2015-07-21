@@ -11,9 +11,7 @@
 
 ### Alex Morega
 * urmărit site-urile cu acte normative (ministere, parlament) și notificat la schimbări ([repo](https://github.com/aptiro/acte-normative))
-* tradus open data handbook
 * descriere și listă de proiecte trecute și idei de la poiana baronilor
-* index cu monitoare oficiale și alte documente publice
 * migrat site [Artis Peritia](http://artisperitia.ro) la Jekyll ([repo](https://github.com/rowingpitou/artisperitia.ro))
 * migrat site [legi-internet.ro](http://www.legi-internet.ro) la Jekyll ([repo](https://github.com/aptiro/legi-internet))
 * formular protecția datelor personale ([repo](https://github.com/aptiro/formular-protectia-datelor))
