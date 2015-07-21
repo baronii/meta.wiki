@@ -1,11 +1,16 @@
-* update site FânFest (Daniel Vrăbioiu)
-* site factual - integrat generatorul de imaginii roșii/albastre (Cosmin Pojoranu)
-* site maricorupti.ro - formular de sugestii (google forms?) (Cosmin Pojoranu)
-* site banipierduti.ro - mici stilizări CSS (reparat diverse chestii mici) (Cosmin Pojoranu)
-* magazin online „democracy store” (Cosmin Pojoranu) (Laura: maybe with boutiqueforge)
-* site „interacțiuni uzuale cu administrația” (info despre instituții care lucrează cu publicul) (Cosmin Pojoranu)
-* urmărit site-urile cu acte normative (ministere, parlament) și notificat la schimbări (Alex Morega)
-* resuscitat hartapoliticii.ro (Cosmin Pojoranu)
-* tradus open data handbook (Alex Morega)
-* descriere și listă de proiecte trecute și idei de la poiana baronilor (Alex Morega)
-* index cu monitoare oficiale și alte documente publice (Alex Morega)
+### Daniel Vrăbioiu
+* update site FânFest
+
+### Cosmin Pojoranu
+* site factual - integrat generatorul de imaginii roșii/albastre
+* site maricorupti.ro - formular de sugestii (google forms?)
+* site banipierduti.ro - mici stilizări CSS (reparat diverse chestii mici)
+* magazin online „democracy store”
+* site „interacțiuni uzuale cu administrația” (info despre instituții care lucrează cu publicul)
+* resuscitat hartapoliticii.ro
+
+### Alex Morega
+* urmărit site-urile cu acte normative (ministere, parlament) și notificat la schimbări
+* tradus open data handbook
+* descriere și listă de proiecte trecute și idei de la poiana baronilor
+* index cu monitoare oficiale și alte documente publice
