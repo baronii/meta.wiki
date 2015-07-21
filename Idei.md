@@ -18,3 +18,4 @@
 * [hambar109](http://www.hambar109.ro) - search în monitoare oficiale ([repo](https://github.com/mgax/hambar109))
 * petiție cu hartă pentru țâșnitori în București ([repo](https://github.com/mgax/fantani))
 * îmbunătățit [JekyllCMS](https://jekyllcms.grep.ro) ([repo](https://github.com/mgax/jekyllcms))
+* scrape mfinante.ro
