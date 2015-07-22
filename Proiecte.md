@@ -10,8 +10,8 @@
 * resuscitat hartapoliticii.ro
 
 ### Alex Morega
+* site pentru poiana baronilor în care explicăm cum funcționează și cum participi
 * urmărit site-urile cu acte normative (ministere, parlament) și notificat la schimbări ([repo](https://github.com/aptiro/acte-normative))
-* descriere și listă de proiecte trecute și idei de la poiana baronilor
 * migrat site [Artis Peritia](http://artisperitia.ro) la Jekyll ([repo](https://github.com/rowingpitou/artisperitia.ro))
 * migrat site [legi-internet.ro](http://www.legi-internet.ro) la Jekyll ([repo](https://github.com/aptiro/legi-internet))
 * formular protecția datelor personale ([repo](https://github.com/aptiro/formular-protectia-datelor))
