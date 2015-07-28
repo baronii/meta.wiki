@@ -22,3 +22,6 @@
 
 ### Lucian Rotaru 
 * [joculet/ chestionar/ trivia game cu informatii pe care ar trebui sa le cunoasca utilizatorul de rand care cumpara online](https://github.com/luciantrustedro/proiecte/wiki/Proiect-Poiana-Baronilor-Locali-2.0)
+
+### Strainu
+* mapping-party OpenStreetMap
