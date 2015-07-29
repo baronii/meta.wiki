@@ -19,6 +19,7 @@
 * petiție cu hartă pentru țâșnitori în București ([repo](https://github.com/mgax/fantani))
 * îmbunătățit [JekyllCMS](https://jekyllcms.grep.ro) ([repo](https://github.com/mgax/jekyllcms))
 * scrape mfinante.ro
+* map of megamosques
 
 ### Lucian Rotaru 
 * [joculet/ chestionar/ trivia game cu informatii pe care ar trebui sa le cunoasca utilizatorul de rand care cumpara online](https://github.com/luciantrustedro/proiecte/wiki/Proiect-Poiana-Baronilor-Locali-2.0)
