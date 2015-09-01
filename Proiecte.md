@@ -27,3 +27,6 @@
 
 ### Strainu
 * [[Mapping party OpenStreetMap]]
+
+### Stefan
+* Natural language processing - creat corpus limba romana + [[detectia emotiilor pe discursuri transcrise]] (ale persoanelor publice) 
